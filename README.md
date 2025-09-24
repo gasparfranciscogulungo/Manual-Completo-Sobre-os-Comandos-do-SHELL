@@ -1023,7 +1023,6 @@ apropos palavra-chave    # Buscar comandos relacionados
 **Criado por**: Gaspar Gulungo  
 **Email**: gasparfranciscogulungo@gmail.com  
 **GitHub**: @gasparfranciscogulungo  
-**Instituição**: 42 Luanda - Discovery Web Programming  
 **Versão**: 1.0  
 **Data**: Setembro 2025
 
